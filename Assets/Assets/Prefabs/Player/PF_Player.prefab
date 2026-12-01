@@ -22,6 +22,7 @@ GameObject:
   - component: {fileID: 1902042522901135507}
   - component: {fileID: 4114323827780023581}
   - component: {fileID: 3771893969778772692}
+  - component: {fileID: 8983460115656094163}
   m_Layer: 6
   m_Name: PF_Player
   m_TagString: Player
@@ -316,3 +317,15 @@ MonoBehaviour:
   bonusVita: 10
   bonusForza: 2
   bonusDifesa: 1
+--- !u!114 &8983460115656094163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3306962618417457100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b532827308a6075409073ce26dd300db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InterazioneQuestGiocatore
