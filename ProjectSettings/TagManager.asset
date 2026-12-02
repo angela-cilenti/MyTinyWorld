@@ -58,5 +58,8 @@ TagManager:
   - name: Minimappa
     uniqueID: 3000601609
     locked: 0
+  - name: NebbiaMinimappa
+    uniqueID: 4192481059
+    locked: 0
   m_RenderingLayers:
   - Default

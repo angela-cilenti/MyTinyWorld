@@ -1,4 +1,3 @@
-using System.Reflection;
 using UnityEngine;
 
 public class MissioneEsplorazione : Missione
@@ -20,6 +19,14 @@ public class MissioneEsplorazione : Missione
     protected override void AvviaObiettivi()
     {
         luogoRaggiunto = false;
+    }
+
+    public override void Ripristina(DatiMissione dati)
+    {
+        luogoRaggiunto =
+            (StatoMissione)dati.stato == StatoMissione.DaConsegnare
+         || (StatoMissione)dati.stato == StatoMissione.Completata;
+        base.Ripristina(dati);
     }
 
     public void RegistraArrivo(BersaglioGiocatore personaggio)
