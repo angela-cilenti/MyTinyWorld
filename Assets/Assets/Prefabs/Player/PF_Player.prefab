@@ -114,6 +114,7 @@ GameObject:
   - component: {fileID: 4114323827780023581}
   - component: {fileID: 3771893969778772692}
   - component: {fileID: 8983460115656094163}
+  - component: {fileID: 3402920017322373117}
   m_Layer: 6
   m_Name: PF_Player
   m_TagString: Player
@@ -421,3 +422,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b532827308a6075409073ce26dd300db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InterazioneQuestGiocatore
+--- !u!114 &3402920017322373117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3306962618417457100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d13a1d4ad446c314c9fc1b860f8a859d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioPersonaggio
+  sorgentePassi: {fileID: 0}
+  sorgenteEffetti: {fileID: 0}
+  passi: []
+  attacco: {fileID: 0}
+  danno: {fileID: 0}
+  morte: {fileID: 0}
+  intervalloMinimoPassi: 0.4

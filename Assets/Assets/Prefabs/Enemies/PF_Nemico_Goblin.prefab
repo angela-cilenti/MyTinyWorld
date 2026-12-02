@@ -181,8 +181,35 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 638355262581380169, guid: 703a6acd0c66bb8418c825675bb0393d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3299161463985269270}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8147334843994351108, guid: 703a6acd0c66bb8418c825675bb0393d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4636931784529804073}
   m_SourcePrefab: {fileID: 100100000, guid: 703a6acd0c66bb8418c825675bb0393d, type: 3}
+--- !u!1 &2541727141779174716 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8147334843994351108, guid: 703a6acd0c66bb8418c825675bb0393d, type: 3}
+  m_PrefabInstance: {fileID: 5933248974277661496}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4636931784529804073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2541727141779174716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d13a1d4ad446c314c9fc1b860f8a859d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioPersonaggio
+  sorgentePassi: {fileID: 0}
+  sorgenteEffetti: {fileID: 0}
+  passi: []
+  attacco: {fileID: 0}
+  danno: {fileID: 0}
+  morte: {fileID: 0}
+  intervalloMinimoPassi: 0.4
 --- !u!4 &6524807917016663921 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 638355262581380169, guid: 703a6acd0c66bb8418c825675bb0393d, type: 3}

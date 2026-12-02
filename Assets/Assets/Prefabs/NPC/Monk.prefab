@@ -104,7 +104,6 @@ GameObject:
   - component: {fileID: 8598766118166950967}
   - component: {fileID: 3321583642774803744}
   - component: {fileID: 3419027954350795482}
-  - component: {fileID: 2581622581810051904}
   - component: {fileID: 6719213112030487230}
   - component: {fileID: 393847378722038223}
   - component: {fileID: 1616288416728680737}
@@ -276,21 +275,6 @@ CapsuleCollider2D:
   m_Offset: {x: 0.022172928, y: -0.051740646}
   m_Size: {x: 0.5608101, y: 1.0338631}
   m_Direction: 0
---- !u!114 &2581622581810051904
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5396128152377231626}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 722b6de9abf148c47a293eb8658a7f48, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StatistichePersonaggio
-  vitaMassima: 100
-  forza: 10
-  difesa: 5
 --- !u!114 &6719213112030487230
 MonoBehaviour:
   m_ObjectHideFlags: 0
