@@ -8,6 +8,8 @@ public class AreaObiettivoMissione : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D altro)
     {
+        Debug.Log("Trigger rilevato: " + altro.gameObject.name);
+
         if (missione == null)
             return;
 
